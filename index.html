@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Finance Tracker</h1>
+
+        <section id="summary">
+            <div class="card">
+                <p>income amount</p>
+                <h2 id="totalincome">---</h2>
+            </div>
+            <div class="card">
+                <p>Expenses Amount</p>
+                <h2 id="totalexpenses">---</h2>
+            </div>
+            <div class="card">
+                <p>Savings Amount</p>
+                <h2 id="savings">---</h2>
+            </div>
+        </section>
+
+        <section id="form">
+            <form>
+                <label for="transaction-type">Type: </label>
+                <select name="transaction-type" id="transaction-type">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+
+                <label for="description">Description</label>
+                <input type="text" name="description" id="description" required>
+
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" name="amount" step="0.01" required>
+
+                <button type="button" onclick=addAmount() id="btn">Submit</button>
+
+            </form>
+        </section>
+
+        <section class="table">
+            <table border id="myTable">
+                <tr>
+                    <th>Description</th>
+                    <th>Expenses</th>
+                    <th>Income</th>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td>Expenses Total</td>
+                    <td>Income Total</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <section class="charts">
+
+        </section>
+    </main>
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+
+</html>
